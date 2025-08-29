@@ -2,7 +2,7 @@ Welcome to the cm-searchbox wiki!
 
 if you want open the relace dialog directly by the keys "cmd-alt-f",you should add following codes in searchbox.js
 
-    CodeMirror.defineOption('searchbox', false, function(cm) {
+```js   CodeMirror.defineOption('searchbox', false, function(cm) {
         cm.addKeyMap({
             'Ctrl-F': function() {
                 if (!Search)
@@ -35,3 +35,4 @@ if you want open the relace dialog directly by the keys "cmd-alt-f",you should a
             }
         });
     });
+```
